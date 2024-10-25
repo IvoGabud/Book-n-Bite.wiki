@@ -1,4 +1,15 @@
 # Funkcionalni zahtjevi
+* Neregistrirani/neprijavljeni korisnik može: 
+* prijaviti se u sustav kreirajući korisničko ime i lozinku
+
+* registrirani korisnik može:
+* prijaviti se na svoj račun unosom korisničkog imena i lozinke
+* generirati kod za pristup grupi
+* unijeti kod za pristup grupi
+* odabrati vrstu jela i lokaciju mjesta gdje se traže restorani
+* ocijeniti listu
+* pretraživati rang listu 
+
 # Ostali zahtjevi
 * Aplikacija mora biti jednostavna za korištenje
 * Aplikacija mora biti javno dostupna
