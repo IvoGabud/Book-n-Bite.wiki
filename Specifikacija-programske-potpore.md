@@ -7,8 +7,21 @@ Registrirani korisnik može:
 * generirati kod za pristup grupi
 * unijeti kod za pristup grupi
 * odabrati vrstu jela i lokaciju mjesta gdje se traže restorani
-* ocijeniti listu
-* pretraživati rang listu 
+* ocijeniti listu jela
+* pretraživati rang listu restorana
+
+Neregistrirani/neprijavljeni restoran može:
+* prijaviti se u sustav ispunjavanjem forme o osnovnim informacijama restorana
+
+Registrirani restoran može:
+* dodati jelo na svoju stranicu
+* ažurirati podatke o restoranu
+
+Admin može:
+* prijaviti se u sustav
+* dohvatiti listu korisnika
+* dohvatiti listu restorana
+* ukloniti korisnički profil ili restoran
 
 # Ostali zahtjevi
 * Aplikacija mora biti jednostavna za korištenje
