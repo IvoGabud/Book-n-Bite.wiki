@@ -1,8 +1,8 @@
 # Funkcionalni zahtjevi
-* Neregistrirani/neprijavljeni korisnik može: 
+Neregistrirani/neprijavljeni korisnik može: 
 * prijaviti se u sustav kreirajući korisničko ime i lozinku
 
-* registrirani korisnik može:
+Registrirani korisnik može:
 * prijaviti se na svoj račun unosom korisničkog imena i lozinke
 * generirati kod za pristup grupi
 * unijeti kod za pristup grupi
