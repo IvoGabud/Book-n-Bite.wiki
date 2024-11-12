@@ -4,4 +4,16 @@
 | 0.2  | Dodani početni funkcionalni zahtjevi | Rene Filipović    |25.10.2024|
 | 0.3  | Dopunjena stranica Home|Ivana Renić|28.10.2024.|
 | 0.4  | Stvorene stranice Dnevnik promjena dokumentacije, Popis literature, Prikaz aktivnosti grupe, Specifikacija zahtjeva sustava, Arhitektura i dizajn sustava | Ivana Renić|28.10.2024.|
+| 0.5 | Dodan je popis obrazaca uporabe | Ivana Renić | 30.10.2024. |
+| 0.6 | Dodan je opis baze podataka | Ivo Gabud | 03.11.2024.|
+| 0.7 | Dodana je relacijska shema baze podataka | Ivo Gabud | 04.11.2024. |
+| 0.8 | Napisani opisi svih obrazaca uporabe | Ivo Gabud, Ivana Renić, Gabrijel Leko | 06.11.2024. |
+| 0.9 | Dodani dijagrami obrazaca uporabe i sekvencijski dijagrami | Ivo Gabud | 06.11.2024.|
+| 0.10 | Popravak funkcionalnih zahtjeva | Filip Knapić | 06.11.2024. |
+| 0.11 | Proširen opis projekta i dodane slike sličnih aplikacija | Ivo Gabud | 07.11.2024. |
+| 0.12 | Proširen opis projekta | Ivana Renić | 11.11.2024. |
+| 0.13 | Ažuriran opis baze podataka | Adrian Ambroz | 12.11.2024. |
+| 0.14. | Prepravljeni i dodani sekvencijski dijagrami te odgovarajući opisi, dopunjen popis literature | Ivana Renić | 12.11.2024. |
+| 0.15. | Izmjena slike relacijske sheme baze podataka | Adrian Ambroz | 12.11.2024. |
+| 0.16. | Dodana arhitektura sustava, popravljeni nefunkcionalni zahtjevi i dodani dionici| Ivana Renić | 12.11.2024.|
 
