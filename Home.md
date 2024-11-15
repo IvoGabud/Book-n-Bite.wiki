@@ -1,4 +1,4 @@
-Welcome to the Book-n-Bite wiki!
+Dobrodošli na Book-n-Bite wiki!
 
 # Programsko inženjerstvo ak.god 2024./2025
 ## Sveučilište u Zagrebu
