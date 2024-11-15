@@ -16,4 +16,5 @@
 | 0.14. | Prepravljeni i dodani sekvencijski dijagrami te odgovarajući opisi, dopunjen popis literature | Ivana Renić | 12.11.2024. |
 | 0.15. | Izmjena slike relacijske sheme baze podataka | Adrian Ambroz | 12.11.2024. |
 | 0.16. | Dodana arhitektura sustava, popravljeni nefunkcionalni zahtjevi i dodani dionici| Ivana Renić | 12.11.2024.|
+|0.17   | Dodan dijagram razreda, prepravljeni funkcionalni zahtjevi i obrasci uporabe, dovršena sva dokumentacija | G.Leko, I.Gabud, R.Filipović, A.Ambroz, F.Knapić, J. Ivanković, I.Renić | 15.11.2024.|
 
