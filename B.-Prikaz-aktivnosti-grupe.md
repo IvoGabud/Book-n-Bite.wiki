@@ -95,6 +95,33 @@
 > * Završni sastanak prije prve predaje
 > * Dogovor o finalnim promjenama za prvu predaju
 
+13. sastanak
+* Datum: 11. prosinca 2024.  
+* Prisustvovali: G.Leko, I.Gabud, R.Filipović, A.Ambroz, F.Knapić, J. Ivanković, I.Renić
+* Teme sastanka:
+> * Potreban popravak sekvencijskih dijagrama (R.Filipović)
+> * Potreban popravak dijagrama obrazaca uporabe (J.Ivanković)
+> * Planiranje daljnjeg rada na projektu i razvoja aplikacije
+
+14. sastanak
+* Datum: 22. prosinca 2024.  
+* Prisustvovali: G.Leko, I.Gabud, R.Filipović, A.Ambroz, F.Knapić, J. Ivanković, I.Renić
+* Teme sastanka:
+> Raspodjela poslova;
+> * Popraviti bazu podataka (F.Knapić)
+> * Napraviti dijagram komponenti (F.Knapić)
+> * Upute za puštanje u pogon (I.Gabud)
+> * Dijagram aktivnosti (G.Leko) 
+> * Dijagram stanja (A.Ambroz)
+> * Dijagram razmještaja (I.Renić)
+> * Dovršiti dizajn (J.Ivanković)
+> * Implementirati dizajn (F.Knapić)
+> * Popraviti modele i napisati endpointove za preostale funkcionalnosti (R.Filipović)
+> * Dovršiti dokumentaciju (I.Renić)
+> * Istražiti i implementirati integraciju s Google maps (G.Leko)
+> * Napisati integracijske testove (A.Ambroz)
+> * Implementirati frontend funkcionalnosti (I.Gabud)
+
 # Plan rada
 
 # Tablica aktivnosti
