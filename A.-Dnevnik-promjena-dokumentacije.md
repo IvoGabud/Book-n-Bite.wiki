@@ -13,8 +13,10 @@
 | 0.11 | Proširen opis projekta i dodane slike sličnih aplikacija | Ivo Gabud | 07.11.2024. |
 | 0.12 | Proširen opis projekta | Ivana Renić | 11.11.2024. |
 | 0.13 | Ažuriran opis baze podataka | Adrian Ambroz | 12.11.2024. |
-| 0.14. | Prepravljeni i dodani sekvencijski dijagrami te odgovarajući opisi, dopunjen popis literature | Ivana Renić | 12.11.2024. |
-| 0.15. | Izmjena slike relacijske sheme baze podataka | Adrian Ambroz | 12.11.2024. |
-| 0.16. | Dodana arhitektura sustava, popravljeni nefunkcionalni zahtjevi i dodani dionici| Ivana Renić | 12.11.2024.|
-|0.17   | Dodan dijagram razreda, prepravljeni funkcionalni zahtjevi i obrasci uporabe, dovršena sva dokumentacija | G.Leko, I.Gabud, R.Filipović, A.Ambroz, F.Knapić, J. Ivanković, I.Renić | 15.11.2024.|
+| 0.14 | Prepravljeni i dodani sekvencijski dijagrami te odgovarajući opisi, dopunjen popis literature | Ivana Renić | 12.11.2024. |
+| 0.15 | Izmjena slike relacijske sheme baze podataka | Adrian Ambroz | 12.11.2024. |
+| 0.16 | Dodana arhitektura sustava, popravljeni nefunkcionalni zahtjevi i dodani dionici| Ivana Renić | 12.11.2024.|
+|0.17   | Dodan dijagram razreda, prepravljeni funkcionalni zahtjevi i obrasci uporabe | G.Leko, I.Gabud, R.Filipović, A.Ambroz, F.Knapić, J. Ivanković, I.Renić | 15.11.2024.|
+| 1.0 | Dovršena sva dokumentacija za prvu reviziju | G.Leko, I.Gabud, R.Filipović, A.Ambroz, F.Knapić, J. Ivanković, I.Renić | 15.11.2024. |
+| 1.1 | Napravljen osnovni dio uputa za puštanje u pogon | Ivo Gabud | 24.12.2024. |
 
