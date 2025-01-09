@@ -19,5 +19,8 @@
 |0.17   | Dodan dijagram razreda, prepravljeni funkcionalni zahtjevi i obrasci uporabe | G.Leko, I.Gabud, R.Filipović, A.Ambroz, F.Knapić, J. Ivanković, I.Renić | 15.11.2024.|
 | 1.0 | Dovršena sva dokumentacija za prvu reviziju | G.Leko, I.Gabud, R.Filipović, A.Ambroz, F.Knapić, J. Ivanković, I.Renić | 15.11.2024. |
 | 1.1 | Napravljen osnovni dio uputa za puštanje u pogon | Ivo Gabud | 24.12.2024. |
-| 1.2 | Dodan dijagram aktivnosti | Ivana Renić | 07.01.2025. |
+| 1.2 | Prepravljeni dijagrami obrazaca uporabe | Jelena Ivanković | 24. 12. 2024. |
+| 1.3 | Dodan dijagram aktivnosti | Gabrijel Leko, Ivana Renić| 07.01.2025. |
+| 1.4 | Prepravljeni sekvencijski dijagrami | Rene Filipović, Ivana Renić | 09.01.2025. |
+| 1.5 | Dodan dijagram komponenata | Filip Knapić, Ivana Renić | 09.01.2025. |
 
