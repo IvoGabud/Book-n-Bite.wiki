@@ -23,4 +23,5 @@
 | 1.3 | Dodan dijagram aktivnosti | Gabrijel Leko, Ivana Renić| 07.01.2025. |
 | 1.4 | Prepravljeni sekvencijski dijagrami | Rene Filipović, Ivana Renić | 09.01.2025. |
 | 1.5 | Dodan dijagram komponenata | Filip Knapić, Ivana Renić | 09.01.2025. |
+| 1.6 | Dodan dijagram stanja | Adrian Ambroz, Ivana Renić | 13.01.2025. |
 
