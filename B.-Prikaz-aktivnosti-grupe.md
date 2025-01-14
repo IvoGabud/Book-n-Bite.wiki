@@ -122,6 +122,13 @@
 > * Napisati integracijske testove (A.Ambroz)
 > * Implementirati frontend funkcionalnosti (I.Gabud)
 
+15. sastanak
+* Datum: 10. siječnja 2025.  
+* Prisustvovali: G.Leko, I.Gabud, R.Filipović, A.Ambroz, F.Knapić, J. Ivanković, I.Renić
+* Teme sastanka:
+> * Pregled dosad napravljenog
+> * Planiranje daljnjeg rada na projektu prije pokazivanja alfa verzije
+
 # Plan rada
 
 # Tablica aktivnosti
