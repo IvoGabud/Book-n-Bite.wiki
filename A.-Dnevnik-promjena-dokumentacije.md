@@ -24,4 +24,5 @@
 | 1.4 | Prepravljeni sekvencijski dijagrami | Rene Filipović, Ivana Renić | 09.01.2025. |
 | 1.5 | Dodan dijagram komponenata | Filip Knapić, Ivana Renić | 09.01.2025. |
 | 1.6 | Dodan dijagram stanja | Adrian Ambroz, Ivana Renić | 13.01.2025. |
+| 1.7 | Dodane korištene tehnologije i alati | Ivana Renić | 14.01.2025. |
 
