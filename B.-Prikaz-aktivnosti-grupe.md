@@ -153,7 +153,14 @@
 * Teme sastanka:
 > * Planiranje daljnjeg rada na projektu nakon pokazivanja alfa verzije
 
-# Plan rada
+20. sastanak
+* Datum: 21. siječnja 2025.
+* Prisustvovali: G.Leko, I.Gabud, R.Filipović, A.Ambroz, F.Knapić, J.Ivanković, I.Renić
+* Teme sastanka:  
+> * Izrada prezentacije 
+> * Popravak Uputa za puštanje u pogon
+> * Dijagram razmještaja
+> * Popravci na frontendu
 
 # Tablica aktivnosti
 
@@ -173,7 +180,8 @@
 | Dijagram stanja |                               |              |            |               |             |               |               |
 | Dijagram aktivnosti |                           |              |            |               |             |               |               |
 | Dijagram komponenti |                           |              |            |               |             |               |               |
-| Korištene tehnologije i alati |         1h        |       1h       |   1h        |       1h      |     1h        |         1h      |     1h         |
+| Usvajanje tehnologija i alata |         1h        |       1h       |   1h        |       1h      |     1h        |         1h      |     1h         |
+|Korištene tehnologije i alati|                           |              |            |               |             |               |               |
 | Ispitivanje programskog rješenja |       1h       |       0.5h       |       1h     |       0h      |       0h      |        0h       |  0h           |
 | Dijagram razmještaja |                          |              |            |               |             |               |               |
 | Upute za puštanje u pogon |                     |              |            |               |             |               |               |
