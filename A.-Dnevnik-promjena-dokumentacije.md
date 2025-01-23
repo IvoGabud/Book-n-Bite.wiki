@@ -27,4 +27,5 @@
 | 1.7 | Dodane korištene tehnologije i alati | Ivana Renić | 14.01.2025. |
 | 1.8 | Dopunjene upute za puštanje u pogon | Ivana Renić | 22.01.2025. |
 | 1.9 | Dodan dijagram razmještaja | Ivana Renić | 23.01.2025.|
+| 1.10. | Dodano ispitivanje programskog rješenja | Ivana Renić, Adrian Ambroz | 23.01.2025. |
 
