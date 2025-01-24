@@ -170,7 +170,7 @@
 | Opis projektnog zadatka |            5h           |       0h       |      0h      |       0h      |       0h      |         0h      |    4h         |
 | Funkcionalni zahtjevi |              0h           |       0h       |      2h      |       0h      |       2h      |         0h      |    3h          |
 | Opis pojedinih obrazaca |            4h           |       4h       |      0h      |       0h      |      0h       |          0h     |    6h         |
-| Dijagram obrazaca |              0h               |       0h       |       0h     |       0h      |       0h      |          4h     |     0h          |
+| Dijagram obrazaca |              0h               |       0h       |       0h     |       0h      |       0h      |          4.5h     |     0h          |
 | Sekvencijski dijagrami |          0h              |       0h       |       3h     |       0h      |       0h      |          0h     |     2h         |
 | Opis ostalih zahtjeva |            0h             |       2h       |       0h     |       1h      |        0h     |          0h     |     2h      |
 | Dionici |                   0h                    |       0h       |        0h    |       0h      |        0h     |          0h     |     1.5h      |
@@ -191,8 +191,8 @@
 | Popis literature |                0h              |       0h       |     0h       |       0h      |      0h       |          0h     |    0.5h      |
 | Izrada baze podataka |            0h              |       0h       |       0h        |       3h      |      6h       |        0h     |    0h         |
 | Spajanje s bazom podataka |            0h         |        0.5h      |        1h       |      0h       |       0h      |      0h       | 0h           |
-| Izrada prezentacije |             2h              |       0h       |        0h       |       0h      |      0h       |        0h     |   0h         |
-| Dizajn aplikacije |               0h              |       0h       |        0h       |       0h      |       0h      |        18h     |  0h           |
+| Izrada prezentacije |             2h              |       0h       |        0h       |       0h      |      0h       |        1h     |   0h         |
+| Dizajn aplikacije |               0h              |       0h       |        0h       |       0h      |       0h      |        26h     |  0h           |
 | Front end |                          20h           |     0h         |        0h       |      0h       |      10h       |      0h       |   0h         |
 | Back end |                       0h               |       10h       |        20h       |       0h      |       0h      |      0h       |   0h        |
 | Postavljanje web aplikacije na poslužitelj |         5h        |  2h            |        5h       |      0h       |       0h      |   0h          | 0h           |
