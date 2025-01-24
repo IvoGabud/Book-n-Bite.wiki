@@ -177,12 +177,12 @@
 | Arhitektura i dizajn sustava |        0h          |       0h       |       0h     |       0h      |      3h       |          0h     |      2h       |
 | Baza podataka |                 0h                |       1h       |       1h     |       4h      |       5h      |          0h     |      0h       |
 | Dijagram razreda |               0h               |       2h       |        0h    |       1h      |       0h      |          0h     |     0.5h        |
-| Dijagram stanja |                               |              |            |               |             |               |               |
+| Dijagram stanja |                     0h          |       0h       |       0h     |       2h      |       0h      |          0h     |      0h         |
 | Dijagram aktivnosti |                           |              |            |               |             |               |               |
 | Dijagram komponenti |                           |              |            |               |             |               |               |
 | Usvajanje tehnologija i alata |         1h        |       1h       |   1h        |       1h      |     1h        |         1h      |     1h         |
 |Korištene tehnologije i alati|                           |              |            |               |             |               |               |
-| Ispitivanje programskog rješenja |       1h       |       0.5h       |       1h     |       0h      |       0h      |        0h       |  0h           |
+| Ispitivanje programskog rješenja |       1h       |       0.5h       |       1h     |       5h      |       0h      |        0h       |  0h           |
 | Dijagram razmještaja |                          |              |            |               |             |               |               |
 | Upute za puštanje u pogon |                     |              |            |               |             |               |               |
 | Dnevnik sastajanja |              0h              |      0h        |      0h      |       0h      |      0h       |            0h   |     1h         |
@@ -197,7 +197,7 @@
 | Back end |                       0h               |       10h       |        20h       |       0h      |       0h      |      0h       |   0h        |
 | Postavljanje web aplikacije na poslužitelj |         5h        |  2h            |        5h       |      0h       |       0h      |   0h          | 0h           |
 | Ažuriranje README-a |           0h                |       0h       |       0h        |       0h      |       0h      |         0h    |  0.5h       |
-| Uređivanje wiki-ja|             1h                |        1h      |         1h      |       1h      |      1h       |         0.5h    |  3.5h      |
+| Uređivanje wiki-ja|             1h                |        1h      |         1h      |       2h      |      1h       |         0.5h    |  3.5h      |
 |Dnevnik promjena dokumentacije|         0h         |      0h        |          0h     |       0h        |        0h     |       0h      |   1h         |
 
 
