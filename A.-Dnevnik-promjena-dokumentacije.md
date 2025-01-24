@@ -29,4 +29,5 @@
 | 1.9 | Dodan dijagram razmještaja | Ivana Renić | 23.01.2025.|
 | 1.10. | Dodano ispitivanje programskog rješenja | Ivana Renić, Adrian Ambroz | 23.01.2025. |
 | 1.11. | Dodan je zaključak i budući rad | Ivana Renić | 23.01.2025. |
+| 1.12. | Ispravljen je dijagram stanja | Adrian Ambroz | 24.01.2025. |
 
