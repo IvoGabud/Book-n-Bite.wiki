@@ -187,6 +187,7 @@
 | Upute za puštanje u pogon |                     |              |            |               |             |               |               |
 | Dnevnik sastajanja |              0h              |      0h        |      0h      |       0h      |      0h       |            0h   |     1h         |
 | Zaključak i budući rad |                        |              |            |               |             |               |               |
+| Ključni izazovi i rješenja |                     |                  |             |               |               |                  |             |
 | Popis literature |                0h              |       0h       |     0h       |       0h      |      0h       |          0h     |    0.5h      |
 | Izrada baze podataka |            0h              |       0h       |       0h        |       3h      |      6h       |        0h     |    0h         |
 | Spajanje s bazom podataka |            0h         |        0.5h      |        1h       |      0h       |       0h      |      0h       | 0h           |
@@ -200,7 +201,7 @@
 |Dnevnik promjena dokumentacije|         0h         |      0h        |          0h     |       0h        |        0h     |       0h      |   1h         |
 
 
-# Dijagram pregleda promjena
+# Dijagrami pregleda promjena
 
 # Ključni izazovi i rješenja
 
