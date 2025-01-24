@@ -178,16 +178,16 @@
 | Baza podataka |                 0h                |       1h       |       1h     |       4h      |       5h      |          0h     |      0h       |
 | Dijagram razreda |               1h               |       2h       |        0h    |       1h      |       0h      |          0h     |     1h        |
 | Dijagram stanja |                     0h          |       0h       |       0h     |       2h      |       0h      |          0h     |      1h         |
-| Dijagram aktivnosti |            0h               |       2h       |      0h      |        0h       |        0h     |               |       2h       |
-| Dijagram komponenti |                 0h          |        0h      |      0h      |        0h       |      3h       |               |       2h        |
+| Dijagram aktivnosti |            0h               |       2h       |      0h      |        0h       |        0h     |         0h      |       2h       |
+| Dijagram komponenti |                 0h          |        0h      |      0h      |        0h       |      3h       |       0h        |       2h        |
 | Usvajanje tehnologija i alata |         1h        |       1h       |   1h        |       1h      |     1h        |         1h      |     2h         |
-|Korištene tehnologije i alati|          0h                 |       2h       |      0h      |        0h       |       0h      |               |      2h       |
+|Korištene tehnologije i alati|          0h                 |       2h       |      0h      |        0h       |       0h      |    0h           |      2h       |
 | Ispitivanje programskog rješenja |       1h       |       0.5h       |       1h     |       5h      |       0h      |        0h       |   4h        |
-| Dijagram razmještaja |               0h           |      0h        |     0h       |       0h        |      0h       |               |      4h       |
-| Upute za puštanje u pogon |          6h           |        0h      |      1h      |       0h        |      0h       |               |      2.5h       |
+| Dijagram razmještaja |               0h           |      0h        |     0h       |       0h        |      0h       |       0h        |      4h       |
+| Upute za puštanje u pogon |          6h           |        0h      |      1h      |       0h        |      0h       |       0h        |      2.5h       |
 | Dnevnik sastajanja |              0h              |      0h        |      0h      |       0h      |      0h       |            0h   |     2h         |
-| Zaključak i budući rad |          0h              |        0h      |      0h      |       0h        |       0h      |               |       4h        |
-| Ključni izazovi i rješenja |          0h           |        0h          |      0h       |      0h         |     0h         |                  |      1h       |
+| Zaključak i budući rad |          0h              |        0h      |      0h      |       0h        |       0h      |       0h        |       4h        |
+| Ključni izazovi i rješenja |          0h           |        0h          |      0h       |      0h         |     0h         |          0h        |      1h       |
 | Popis literature |                0h              |       0h       |     0h       |       0h      |      0h       |          0h     |    0.5h      |
 | Izrada baze podataka |            0h              |       0h       |       2h        |       3h      |      6h       |        0h     |    0h         |
 | Spajanje s bazom podataka |            0h         |        0.5h      |        1h       |      0h       |       0h      |      0h       | 0h           |
