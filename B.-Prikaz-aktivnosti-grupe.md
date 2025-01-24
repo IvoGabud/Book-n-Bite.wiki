@@ -176,7 +176,7 @@
 | Dionici |                   0h                    |       0h       |        0h    |       0h      |        0h     |          0h     |     1.5h      |
 | Arhitektura i dizajn sustava |        0h          |       0h       |       0h     |       0h      |      3h       |          0h     |      2h       |
 | Baza podataka |                 0h                |       1h       |       1h     |       4h      |       5h      |          0h     |      0h       |
-| Dijagram razreda |               0h               |       2h       |        0h    |       1h      |       0h      |          0h     |     0.5h        |
+| Dijagram razreda |               0h               |       2h       |        0h    |       1h      |       0h      |          0h     |     1h        |
 | Dijagram stanja |                     0h          |       0h       |       0h     |       2h      |       0h      |          0h     |      1h         |
 | Dijagram aktivnosti |                           |       2h       |      0h      |               |             |               |       2h       |
 | Dijagram komponenti |                           |        0h      |      0h      |               |             |               |       2h        |
