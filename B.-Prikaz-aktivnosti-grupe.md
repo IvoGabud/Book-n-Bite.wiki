@@ -203,3 +203,10 @@
 # Dijagram pregleda promjena
 
 # Ključni izazovi i rješenja
+
+Prvi i ključni izazov s kojim smo se susreli bio je savladavanje novih tehnologija potrebnih za izradu kvalitetne web-aplikacije. Mnogi članovi tima prvi su se put susreli s alatima poput Reacta, Bootstrapa i GitHuba. Također, rijetki od nas su prije radili na ovakvom projektu. Ovaj izazov riješili smo postupnim učenjem kroz praksu i vlastite pogreške, uz međusobno pomaganje i suradnju, pri čemu su iskusniji članovi tima aktivno pomagali onima s manje iskustva.
+
+Dodatni izazov bila je i pametna raspodjela poslova unutar tima, kako bi svaki član mogao doprinijeti na najbolji mogući način, a pritom se držati zadanih rokova. Održavanje jasne komunikacije i dogovora među članovima bilo je ključno za uspješnu realizaciju projekta.
+
+Ovaj projekt pružio nam je ne samo tehničko znanje u razvoju web-aplikacije, već i dragocjeno iskustvo u organizaciji, suradnji i upravljanju vremenom. Naučili smo važnost timskog rada, dobre komunikacije i međusobnog povjerenja kao ključnih elemenata za postizanje zajedničkog cilja.
+
