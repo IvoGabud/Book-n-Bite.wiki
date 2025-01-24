@@ -202,6 +202,15 @@
 
 
 # Dijagrami pregleda promjena
+![kontributori](https://github.com/IvoGabud/Book-n-Bite/blob/devdoc/documentation/images/contributors/Commits%20over%20time.png)
+![kontributori](https://github.com/IvoGabud/Book-n-Bite/blob/devdoc/documentation/images/contributors/Ambroz.png)
+![kontributori](https://github.com/IvoGabud/Book-n-Bite/blob/devdoc/documentation/images/contributors/FilipKnapic.png)
+![kontributori](https://github.com/IvoGabud/Book-n-Bite/blob/devdoc/documentation/images/contributors/IvoGabud.png)
+![kontributori](https://github.com/IvoGabud/Book-n-Bite/blob/devdoc/documentation/images/contributors/jelena.png)
+![kontributori](https://github.com/IvoGabud/Book-n-Bite/blob/devdoc/documentation/images/contributors/renic.png)
+![kontributori](https://github.com/IvoGabud/Book-n-Bite/blob/devdoc/documentation/images/contributors/RFilipovic.png)
+![kontributori](https://github.com/IvoGabud/Book-n-Bite/blob/devdoc/documentation/images/contributors/Rielriel.png)  
+- Gabrijel Leko pod imenom Rielriel
 
 # Ključni izazovi i rješenja
 
